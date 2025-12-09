@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Anujin 💖</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffb6c1, #ffe6f0);
+      font-family: 'Arial', sans-serif;
+      text-align: center;
+      padding-top: 80px;
+      color: #d6336c;
+    }
+    .card {
+      background: white;
+      width: 320px;
+      margin: auto;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    h1 {
+      font-size: 28px;
+    }
+    p {
+      font-size: 16px;
+      color: #444;
+    }
+    button {
+      margin-top: 20px;
+      background: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 16px;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e63950;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Hi Anujin 💖</h1>
+    <p>
+      I just wanted to be honest with you.<br><br>
+      I like you — not loudly, not dramatically,<br>
+      just sincerely and warmly.<br><br>
+      You make my days a little brighter 🌸
+    </p>
+
+    <button onclick="showMsg()">Click me 💌</button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function showMsg() {
+      document.getElementById("msg").innerHTML =
+        "No pressure at all — I just wanted you to know 💕";
+    }
+  </script>
+
+</body>
+</html>
